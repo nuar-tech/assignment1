@@ -66,7 +66,7 @@ public class LibraryApp {
             scanner.next();
         }
         int value = scanner.nextInt();
-        scanner.nextLine(); // consume newline
+        scanner.nextLine();
         return value;
     }
 
@@ -149,4 +149,3 @@ public class LibraryApp {
         System.out.println("Deleted: " + book.title);
     }
 }
-
